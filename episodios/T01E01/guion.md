@@ -24,32 +24,33 @@ Imagen: línea del tiempo grabada en barro. Una barrera marca 500.000 años; las
 ## 3. El fósil que dividió Orce
 Imagen: tres huesos dibujados en pluma, con interrogantes. Sello «En disputa». Sin retratos de personas reales.
 - En mil novecientos ochenta y tres se publicó un fragmento de cráneo hallado en Venta Micena, muy cerca de Orce. Sus descubridores lo presentaron como humano. {H T13}
-- Durante años se sumaron otros restos. Y durante años, otros especialistas los rechazaron: los fragmentos no conservaban rasgos suficientes para atribuirlos al género Homo. {H T13}
+- Durante años se sumaron otros restos. Y durante años, otros especialistas los rechazaron: no veían en ellos rasgos suficientes para llamarlos humanos. Del cráneo se dijo que podía ser de un caballo joven, o de un rumiante. {H T13 G24}
 - Conviene decir quién lo cuenta. Parte de quienes firman ese rechazo son también autores del estudio del diente que acabamos de ver. En ciencia, quien juzga una prueba a veces tiene la suya propia. {I T13}
 - Hubo incluso otro diente. Un fragmento encontrado en mil novecientos noventa y cuatro, fuera de la excavación. Se publicó como molar humano. La revisión posterior propuso algo menos glorioso: probablemente, un trozo de diente de hipopótamo. {I T13}
-- ¿Fue un fracaso? No exactamente. Se propuso una idea, se examinó y se discutió. Lo que queda en pie no es lo que más ilusión hacía. Es lo que mejor resiste. {N}
+- El otro lado no se ha rendido. En dos mil veinticuatro, un equipo que ha vuelto a fechar los sitios de Orce seguía contando como humanos aquel cráneo y aquel diente. {H G24}
+- Más de cuarenta años después, la discusión sigue abierta. Así que vamos a hacer algo prudente: apoyarnos en lo que aceptan los dos bandos. {I T13 G24}
 
-## 4. Lo que sí resiste
+## 4. Lo que aceptan los dos bandos
 Imagen: excavación de Barranco León por capas. Aparecen lascas de sílex que encajan entre sí como un puzle; una costilla enorme con una marca de corte; el diente, señalado con trazo grabado.
-- Y en Orce hay mucho que resiste. {N}
+- Y en Orce hay mucho en lo que coinciden. {N}
 - En Barranco León y en Fuente Nueva tres aparecieron herramientas de piedra. Sencillas: lascas cortantes, sacadas a golpes de un canto de sílex. {H O00}
 - Algunas piezas todavía encajan entre sí, como un puzle. Alguien talló allí mismo, y podemos seguir parte del orden de sus golpes. {H T13}
 - También hay huesos de grandes animales, rotos a golpes y con señales de corte. Una costilla enorme, quizá de hipopótamo, conserva una marca larga y curva. Sus investigadores la relacionan con la extracción de las vísceras. {I T13}
-- No sabemos si cazaron a ese animal o si llegaron cuando ya estaba muerto. La marca dice que lo cortaron. No dice cómo murió. {I T13}
+- No sabemos si mataron a ese animal, o si llegaron cuando ya estaba muerto. La marca dice que lo cortaron. No dice cómo murió. {I T13}
 - Y entre esas piedras y esos huesos, dentro de la capa excavada, estaba nuestro diente de leche. Un primer molar inferior izquierdo. Muy gastado por el uso. {H T13}
 - En dos mil trece se presentó con un título rotundo: el fósil humano más antiguo de Europa. {H T13}
 - Quedaba una pregunta. ¿Cuánto es antiguo? {N}
 
 ## 5. Brújulas en el barro
 Imagen: escena de las brújulas del minuto de prueba, ampliada. Barra magnética vertical que alterna normal e invertido. Contador de muestras: 110 → 65.
-- A estas edades, el carbono catorce no sirve. Su límite está en unos cincuenta mil años. Hay que buscar otros relojes. {H C14}
-- El primero es el campo magnético de la Tierra. Cuando el barro se deposita, algunos minerales quedan orientados según ese campo, como brújulas diminutas. {H PEND}
+- A estas edades, el carbono catorce no sirve. Solo alcanza unas decenas de miles de años. Hay que buscar otros relojes. {H C14}
+- El primero es el campo magnético de la Tierra. Cuando el barro se deposita, algunos granos magnéticos tienden a orientarse con ese campo, como brújulas diminutas. {H DRM}
 - Y el campo ha cambiado de sentido muchas veces. En ciertas épocas, una brújula habría señalado al sur. {H P18 O00}
 - En Orce tomaron ciento diez muestras orientadas y las calentaron paso a paso, para borrar el magnetismo más reciente y dejar a la vista el original. {H O00}
 - ¿Sabes cuántas dieron una señal estable? Sesenta y cinco. Las demás no sirvieron. Esa parte casi nunca se cuenta, y es la que hace fiable el resultado. {H O00}
 - Las sesenta y cinco decían lo mismo: campo invertido. {H O00}
-- Eso las lleva más allá de la última gran inversión, hace unos setecientos ochenta mil años. {H O00}
-- Pero cuidado. El magnetismo no da una fecha. Da una época. Por sí solo, el margen era enorme: entre setecientos ochenta mil años y un millón setecientos setenta mil. {H O00}
+- Eso las lleva más allá de la última gran inversión, hace casi ochocientos mil años. {H O00}
+- Pero cuidado. El magnetismo no da una fecha. Da una época. Por sí solo, el margen era enorme: desde casi ochocientos mil años hasta un millón setecientos setenta mil. {H O00}
 - Hay que cruzarlo con algo más. {N}
 
 ## 6. Ratones, cuarzo y paciencia
@@ -64,7 +65,7 @@ Imagen: tres relojes en paralelo: un roedor, un grano de cuarzo, un sedimento en
 ## 7. La sierra partida en dos
 Imagen: viaje por el mapa de Orce a Burgos. Corte vertical de la trinchera del ferrocarril con las cuevas rellenas; se señalan Sima del Elefante y Gran Dolina.
 - Subimos al norte. Sierra de Atapuerca, Burgos. {N}
-- Aquí una trinchera abierta para el ferrocarril cortó la roca y dejó a la vista antiguas cuevas, rellenas de sedimento hasta arriba. {H P18 H25}
+- Aquí una trinchera abierta para el ferrocarril cortó la roca y dejó a la vista varias cuevas, rellenas de sedimento hasta arriba. {H P18 H25}
 - Una de ellas se llama Gran Dolina. En una capa conocida como estrato Aurora aparecieron, a mediados de los noventa, restos humanos con herramientas de piedra. {H P18 I26}
 - Encima de esa capa, el magnetismo del barro cambia de sentido. Así que los huesos que hay debajo tenían que ser anteriores a aquella gran inversión. {H P18}
 - La frontera del medio millón de años se había roto. {I O00}
@@ -76,7 +77,7 @@ Imagen: viaje por el mapa de Orce a Burgos. Corte vertical de la trinchera del f
 Imagen: sobria, sin sangre. Un hueso en silueta, líneas finas que aparecen una a una. Contador de individuos: 13–15.
 - Los huesos de Gran Dolina guardan algo más difícil de mirar. Muchos tienen marcas de corte. {H I26}
 - Son señales del procesado de los cuerpos. Sus investigadores las interpretan como canibalismo. {I I26}
-- En la campaña de dos mil veintiséis aparecieron al menos veinticuatro fósiles nuevos. El número mínimo de personas identificadas subió a entre trece y quince, con al menos seis adultos. {H I26}
+- En el verano de dos mil veintiséis aparecieron al menos veinticuatro fósiles nuevos. El número mínimo de personas identificadas subió a entre trece y quince, con al menos seis adultos. {H I26}
 - Es un anuncio reciente del equipo de excavación. El estudio detallado está en marcha, y las cifras pueden cambiar. {H I26}
 - Lo que no podemos hacer es rellenar el silencio. ¿Hambre? ¿Violencia entre grupos? ¿Un gesto que no sabemos leer? Los cortes muestran lo que hicieron las manos. No lo que pensaba quien las movía. {N}
 
@@ -85,7 +86,7 @@ Imagen: Sima del Elefante en sección. Se baja dos metros desde TE9 hasta TE7. E
 - A pocos pasos, en la misma trinchera, está la Sima del Elefante. Sus capas más profundas son más antiguas. {H P18 H25}
 - Allí se conocía ya un trozo de mandíbula, de alrededor de un millón doscientos mil años. {H H25}
 - En dos mil veintidós, dos metros más abajo, apareció la cara. Varios fragmentos del lado izquierdo de una persona adulta: parte del pómulo, del maxilar y de dos muelas. {H H25}
-- Su nombre oficial es A T E siete, guion, uno. Su equipo la llamó Pink. Es un guiño al disco de Pink Floyd sobre la cara oculta de la Luna y a la investigadora que firma en primer lugar, Rosa Huguet. {H N25}
+- En los papeles es un código. Todo el mundo la conoce por su apodo: Pink. {H I25}
 - Las piezas se unieron por sus zonas de contacto y se completaron con reconstrucción digital. {H H25}
 - Y cuando la cara tomó forma, no encajaba con la de sus vecinos de Gran Dolina. {H H25}
 - Homo antecessor tenía un rostro medio de aspecto moderno. Pink no: es una cara más primitiva, plana junto a la nariz, y quizá sin una nariz saliente como la nuestra. {I H25}
@@ -94,7 +95,7 @@ Imagen: Sima del Elefante en sección. Se baja dos metros desde TE9 hasta TE7. E
 ## 10. El mundo de Pink
 Imagen: recreación con aviso: bosque húmedo, agua, bisontes e hipopótamos a lo lejos. Después, los objetos reales sobre fondo liso: canto de cuarzo, dos lascas, costilla.
 - ¿Cómo era el mundo de Pink? {N}
-- Alrededor de la cueva había árboles, arbustos y agua. Bosque abierto y húmedo. Robles, pinos, avellanos. Por allí pasaban bisontes, grandes ciervos, hipopótamos y probablemente macacos. {H H25}
+- Alrededor de la cueva había árboles, arbustos y agua. Era un bosque abierto y húmedo. Robles, pinos, avellanos. Por allí pasaban bisontes, grandes ciervos, hipopótamos y probablemente macacos. {H H25}
 - En la misma capa había un canto de cuarzo al que solo se le sacaron dos lascas. Con eso bastó para darle filo. Los primeros análisis indican que pudo servir para romper huesos. {I H25}
 - Y una costilla de un animal pequeño, con marcas de haberle quitado la carne. {H H25}
 - Pero el detalle que más nos acerca a Pink está en su boca. Entre dos muelas hay un surco pulido, con arañazos finos y paralelos. Lo más probable es que lo dejara un palillo, usado una y otra vez. {I H25}
@@ -107,6 +108,7 @@ Imagen: el gráfico central del episodio. Tres franjas sobre la misma escala: el
 - Ahora recupera las cifras del diente de Orce. Cerca de un millón cuatrocientos mil, según un estudio. Un millón doscientos ochenta mil, según otro. {H T13 G24}
 - Pon las franjas una encima de otra. {N}
 - Se pisan. {H T13 G24 H25}
+- Y hay más. Un año antes de que se presentara a Pink, el equipo que volvió a fechar los sitios de Orce ya discutía la edad de la Sima del Elefante. Con un margen de error más exigente, decían, la franja se ensancha mucho. Y su fauna les parecía más reciente que la de Orce. {H G24}
 - El diente podría ser más antiguo que la cara. La cara podría ser más antigua que el diente. Con lo que hay publicado, ordenarlos con seguridad no es posible. {I T13 G24 H25}
 - Por eso los titulares pueden confundir. Pink es la cara más antigua conocida de Europa occidental. No es necesariamente el resto humano más antiguo. Y ninguno de los dos es, con seguridad, el primer habitante. {I H25}
 - Piensa en la probabilidad de que el primer grupo que llegó dejara un fósil, de que ese fósil se conservara y de que nosotros excaváramos justo ahí. Lo más antiguo que conocemos es siempre una edad mínima. Una puerta que solo puede moverse hacia atrás. {I}
@@ -115,8 +117,8 @@ Imagen: el gráfico central del episodio. Tres franjas sobre la misma escala: el
 Imagen: mapa con dos rutas en trazo discontinuo: desde el este de Europa y por Gibraltar. Luego, la línea del tiempo con un hueco entre 1,1 y 0,9 millones de años.
 - Quedan dos preguntas abiertas. {N}
 - La primera: ¿por dónde vinieron? Fuera de África hay humanos en Dmanisi, en Georgia, hace al menos un millón ochocientos mil años. El equipo de Pink se inclina por una llegada desde el este de Europa hacia el oeste. {P H25}
-- El equipo que volvió a datar Orce en dos mil veinticuatro propone otra cosa: que cruzaron el estrecho de Gibraltar, hace alrededor de un millón trescientos mil años. {P G24}
-- En ese paso no hay huellas. Hay argumentos. Por eso, en nuestro mapa, las dos rutas van con línea discontinua. {I}
+- El equipo que volvió a fechar los sitios de Orce propone otra cosa: que cruzaron el estrecho de Gibraltar, hace alrededor de un millón trescientos mil años. {P G24}
+- De ese viaje no tenemos pruebas directas. Tenemos argumentos. Por eso, en nuestro mapa, las dos rutas van con línea discontinua. {I}
 - La segunda pregunta: ¿qué fue de la gente de Pink? {N}
 - Entre la Sima del Elefante y el Homo antecessor de Gran Dolina hay cientos de miles de años, y dos especies distintas. {I H25}
 - Algunos investigadores proponen que un episodio de clima extremo vació Europa de humanos. Otros datos no muestran un golpe tan duro en la península. Pudieron desaparecer antes de que llegaran los siguientes. O pudieron, por poco tiempo, coincidir. {P H25}

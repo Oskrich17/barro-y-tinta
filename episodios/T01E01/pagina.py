@@ -1,7 +1,7 @@
 # Genera la página de lectura a partir de guion.md y fuentes.md
 import re,html,sys
 e=html.escape
-F=[[c.strip() for c in l.split(' | ')] for l in open('fuentes.md').read().replace(' |\n',' | \n').split('\n')[2:] if l.strip()]
+F=[[c.strip() for c in l.split(' | ')] for l in open('fuentes.md').read().replace(' |\n',' | \n').split('\n')[2:] if l.count(' | ')>2]
 K={'H':('h','Hecho'),'I':('i','Interpretación'),'P':('p','Hipótesis'),'L':('l','Leyenda'),'N':('n','')}
 t=open('guion.md').read();parts=t.split('\n## ')
 claves={f[0] for f in F};W=0;body=nav=''
@@ -17,7 +17,7 @@ for n,s in enumerate(parts[1:],1):
     body+=f'<section id="s{n}"><header><h2>{e(ti)}</h2><span>Minuto {int(m)}:{int(m%1*60):02d}</span></header><div class="t">{out}</div><aside><b>En pantalla</b> {e(img)}</aside></section>\n'
     nav+=f'<a href="#s{n}">{e(ti)}</a>'
 mins=round(W/123)
-src=''.join(f'<li id="f-{f[0]}"><b>{f[0]}</b><div>{e(f[1])}<br><i>{e(f[2])}</i>'+(f' <a href="{e(f[3])}">Abrir la fuente</a>' if len(f)>3 and f[3] else '')+'</div></li>' for f in F)
+src=''.join(f'<li id="f-{f[0]}"><b>{f[0]}</b><div>{e(f[1])}<br><i>{e(f[2])}</i>'+(f' <a href="{e(f[3])}">Abrir la fuente</a>' if len(f)>3 and f[3] else '')+'</div></li>' for f in F if len(f)>3)
 B=[('Diente de Orce, estudio de 2013',1.02,1.73,1.4,'Entre 1,02 y 1,73. Propuesta: cerca de 1,4'),('Diente de Orce, estudio de 2024',1.21,1.35,1.28,'1,28 ± 0,07'),('Pink, la cara de Atapuerca',1.1,1.4,None,'Entre 1,1 y 1,4')]
 pos=lambda v:(1.8-v)/.9*100
 bars=''.join(f'<div class="r"><b>{a}</b><div class="tr"><i class="b{j}" style="left:{pos(hi):.1f}%;width:{pos(lo)-pos(hi):.1f}%">'+(f'<u style="left:{(hi-c)/(hi-lo)*100:.0f}%"></u>' if c else '')+f'</i></div><span>{d}</span></div>' for j,(a,lo,hi,c,d) in enumerate(B))

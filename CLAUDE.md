@@ -20,11 +20,15 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 ## Voz: cómo se regenera
 - sherpa-onnx 1.13.x (la 2.x no incluye el módulo fonético), modelo kokoro-multi-lang-v1_0, lang=es, sin lexicon.
 
+## Cómo se produce un episodio (en episodios/TxxEyy, siguiendo este orden)
+1. guion.md aprobado y fuentes.md. 2. voz.py (narración) y asr.py (comprobación). 3. tiempos.py crea tiempos.js. 4. Escenas en escenas1.js y escenas2.js, sobre motor.js y dibujos.js. 5. `node render.js prueba` y `node render.js hoja` para revisar. 6. sonido.py, subs.py y descripcion.py. 7. `node render.js seg` en cuatro tramos paralelos; unir y montar con ffmpeg. 8. Revisar el montaje: duración, volumen (cerca de -14 LUFS), tramos negros y transcripción de la mezcla.
+- WAV, segmentos y vídeo final no se guardan en el repositorio: se regeneran.
+
 ## Estado
-- Fases 1 y 2 terminadas. Fase 3: minuto de prueba aprobado.
-- Repositorio creado. Guion del piloto (episodios/T01E01/guion.md) escrito y pendiente de la aprobación del propietario: no producir el vídeo antes.
-- fuentes.md indica qué se ha leído de cada fuente. pagina.py genera la página de lectura.
-- Pendiente antes de grabar: fuente sobre la orientación magnética de los sedimentos (clave PEND); texto completo de G24, W20 y N25; dibujar ATE7-1 según las figuras publicadas; marca (OEPM) y dominio.
+- Fases 1 y 2 terminadas. Minuto de prueba y guion del piloto aprobados.
+- Piloto T01E01 producido y pendiente de la revisión del propietario. No publicado.
+- Correcciones al guion posteriores a la aprobación: ver el final de fuentes.md.
+- Pendiente: marca (OEPM) y dominio; fases 4 y 5 (conexión con YouTube, con permiso).
 
 ## Avisos
 - El repositorio es público: no subir nada confidencial, credenciales ni datos personales.

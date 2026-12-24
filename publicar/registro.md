@@ -4,3 +4,6 @@
 - 2026-12-24 15:49 UTC: subido en privado rdhWJLPVPXw («El caníbal de la Gran Dolina: ¿quién se comió a quién en Atapuerca?»)
 - 2026-12-24 15:49 UTC: miniatura puesta en rdhWJLPVPXw
 - 2026-12-24 15:50 UTC: rdhWJLPVPXw pasa a public
+- 2026-12-24 16:34 UTC: subido en privado HsiLpKFLkx0 («La Sima de los Huesos: 29 cuerpos en un pozo. ¿Fue un funeral?»)
+- 2026-12-24 16:34 UTC: miniatura puesta en HsiLpKFLkx0
+- 2026-12-24 16:35 UTC: HsiLpKFLkx0 pasa a public

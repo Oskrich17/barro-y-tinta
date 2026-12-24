@@ -1,3 +1,6 @@
 - 2026-12-24 13:35 UTC: subido en privado 7rYRduHTZEo («¿Quién llegó primero? Orce, Atapuerca y la cara más antigua de Europa occidental»)
 - 2026-12-24 13:36 UTC: 7rYRduHTZEo pasa a public
 - 2026-12-24 13:45 UTC: miniatura puesta en 7rYRduHTZEo
+- 2026-12-24 15:49 UTC: subido en privado rdhWJLPVPXw («El caníbal de la Gran Dolina: ¿quién se comió a quién en Atapuerca?»)
+- 2026-12-24 15:49 UTC: miniatura puesta en rdhWJLPVPXw
+- 2026-12-24 15:50 UTC: rdhWJLPVPXw pasa a public

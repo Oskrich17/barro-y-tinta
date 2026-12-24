@@ -8,6 +8,7 @@ El permiso temporal se guarda fuera del repositorio, en el archivo que indica YT
   python youtube.py subir video.mp4 datos.json     sube en PRIVADO y escribe el identificador
   python youtube.py estado ID
   python youtube.py miniatura ID imagen.jpg
+  python youtube.py programar ID 2026-12-27T11:00:00Z   publica solo en esa fecha; con aprobación expresa
   python youtube.py visibilidad ID public   solo con aprobación expresa del propietario
 Cada operación queda anotada en publicar/registro.md.
 """
@@ -53,6 +54,6 @@ elif c=='subir':
     i=json.loads(b)['id'];anota(f'subido en privado {i} («{d["snippet"]["title"]}»)');print('ID',i)
 elif c=='estado': print(json.dumps(js(pide(A+'/youtube/v3/videos?part=status,processingDetails,contentDetails&id='+a[0],h=tok())),indent=1))
 elif c=='miniatura': js(pide(A+'/upload/youtube/v3/thumbnails/set?videoId='+a[0],open(a[1],'rb').read(),{**tok(),'Content-Type':'image/jpeg'}));anota('miniatura puesta en '+a[0]);print('Miniatura puesta')
-elif c=='visibilidad':
-    s=js(pide(A+'/youtube/v3/videos?part=status&id='+a[0],h=tok()))['items'][0]['status'];s={k:s[k] for k in('embeddable','license','publicStatsViewable','selfDeclaredMadeForKids') if k in s};s['privacyStatus']=a[1]
-    print(js(pide(A+'/youtube/v3/videos?part=status',json.dumps({'id':a[0],'status':s}).encode(),{**tok(),'Content-Type':'application/json'},'PUT'))['status']);anota(f'{a[0]} pasa a {a[1]}')
+elif c in('visibilidad','programar'):
+    s=js(pide(A+'/youtube/v3/videos?part=status&id='+a[0],h=tok()))['items'][0]['status'];s={k:s[k] for k in('embeddable','license','publicStatsViewable','selfDeclaredMadeForKids') if k in s};s.update({'privacyStatus':'private','publishAt':a[1]} if c=='programar' else {'privacyStatus':a[1]})
+    print(js(pide(A+'/youtube/v3/videos?part=status',json.dumps({'id':a[0],'status':s}).encode(),{**tok(),'Content-Type':'application/json'},'PUT'))['status']);anota(f'{a[0]} se publicará el {a[1]}' if c=='programar' else f'{a[0]} pasa a {a[1]}')

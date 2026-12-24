@@ -7,3 +7,9 @@
 - 2026-12-24 16:34 UTC: subido en privado HsiLpKFLkx0 («La Sima de los Huesos: 29 cuerpos en un pozo. ¿Fue un funeral?»)
 - 2026-12-24 16:34 UTC: miniatura puesta en HsiLpKFLkx0
 - 2026-12-24 16:35 UTC: HsiLpKFLkx0 pasa a public
+- 2026-12-24 17:31 UTC: subido en privado heQyLEfXVUc («¿Quién llegó primero a la península? #Shorts»)
+- 2026-12-24 17:31 UTC: subido en privado GlEGhqbhmw0 («¿Por qué se los comieron? Atapuerca, hace 850.000 años #Shorts»)
+- 2026-12-24 17:31 UTC: subido en privado 2KHRxYM1Cyk («29 personas en el fondo de un pozo: ¿quién las echó? #Shorts»)
+- 2026-12-24 17:32 UTC: heQyLEfXVUc pasa a public
+- 2026-12-24 17:32 UTC: GlEGhqbhmw0 se publicará el 2026-12-27T11:00:00Z
+- 2026-12-24 17:32 UTC: 2KHRxYM1Cyk se publicará el 2026-12-30T11:00:00Z

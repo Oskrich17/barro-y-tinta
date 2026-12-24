@@ -6,6 +6,7 @@ for n,(t,e,v,d) in V.items():
     ks=[];[ks.append(k) for m in re.findall(r'\{\w((?: \w+)*)\}',G[n-1]) for k in m.split() if k not in ks]
     F={l.split(' | ')[0]:l.split(' | ') for l in open(f'../episodios/{e}/fuentes.md') if l.count(' | ')>=2}
     f='\n'.join(f'- {F[k][1]}. {F[k][3].strip() if len(F[k])>3 else ""}'.strip() for k in ks)
-    o[n]=dict(titulo=t,descripcion=f'{d}\n\nVídeo completo: https://www.youtube.com/watch?v={v}\n\nFuentes:\n{f}\n\nVoz sintética. Dibujos y esquemas propios: no son copias de los fósiles.\nSiluetas: Game Icons (game-icons.net), CC BY 3.0.')
+    o[n]=dict(titulo=t,descripcion=f'{d}\n\nVídeo completo: https://www.youtube.com/watch?v={v}\n\nFuentes:\n{f}\n\nVoz sintética. Guion elaborado con ayuda de inteligencia artificial a partir de estas fuentes. Dibujos y esquemas propios: no son copias de los fósiles.\nSiluetas: Game Icons (game-icons.net), CC BY 3.0.')
     assert len(t)<=100 and len(o[n]['descripcion'])<4900
+for n in V: json.dump(dict(snippet=dict(title=o[n]['titulo'],description=o[n]['descripcion'],tags=['historia de España','Atapuerca','prehistoria','evolución humana','arqueología'],categoryId='27',defaultLanguage='es',defaultAudioLanguage='es'),status=dict(privacyStatus='private',selfDeclaredMadeForKids=False,embeddable=True,license='youtube')),open(f'youtube{n}.json','w'),ensure_ascii=False,indent=1)
 json.dump(o,open('metadatos.json','w'),ensure_ascii=False,indent=1);print(o[3]['descripcion'])

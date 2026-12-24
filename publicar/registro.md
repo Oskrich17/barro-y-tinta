@@ -19,3 +19,8 @@
 - 2026-12-24 18:12 UTC: subido en privado pN7kc3mHYR0 («¿Quién se comió a estos 13 neandertales? #Shorts»)
 - 2026-12-24 18:13 UTC: WFKDn-VvYFQ pasa a public
 - 2026-12-24 18:13 UTC: pN7kc3mHYR0 pasa a public
+- 2026-12-24 18:56 UTC: subido en privado I1DMuXk1Nag («¿El último neandertal vivió en Gibraltar?»)
+- 2026-12-24 18:56 UTC: miniatura puesta en I1DMuXk1Nag
+- 2026-12-24 18:56 UTC: subido en privado hUMDbPXR6FQ («¿Dónde vivió el último neandertal? #Shorts»)
+- 2026-12-24 18:56 UTC: I1DMuXk1Nag pasa a public
+- 2026-12-24 18:56 UTC: hUMDbPXR6FQ pasa a public

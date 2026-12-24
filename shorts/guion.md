@@ -40,3 +40,13 @@ Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fu
 - Pero un grupo entero también puede caer a manos de otro. {I}
 - ¿Fue comida, o un ritual? Quienes excavaron la cueva escriben que no se puede saber. {H R14}
 - Las pistas, en el vídeo completo. {N}
+
+## 5. ¿Dónde vivió el último neandertal?
+- Dicen que el último neandertal vivió en esta cueva de Gibraltar. ¿Es verdad? {P F06}
+- En dos mil seis se fecharon unos carbones del fondo. Resultado: veintiocho mil años. {H F06 Z06}
+- Primera trampa: no son años de calendario. Corregidos, son varios miles más. {H Z06}
+- Segunda: eran trozos diminutos. Una lombriz puede moverlos de capa. {I Z06}
+- Y tercera: a la entrada de la cueva también acamparon humanos como nosotros. {H Z06}
+- ¿Quién encendió ese fuego? El carbón no lo dice. {I Z06}
+- Hoy se discute si en el sur duraron hasta hace unos treinta y siete mil años. {I Z17 W13}
+- Las pistas del último neandertal, en el vídeo completo. {N}

@@ -3,6 +3,7 @@ La clave del cliente OAuth la añade el proxy del entorno (cabecera Basic): nunc
 El permiso temporal se guarda fuera del repositorio, en el archivo que indica YT_TOKEN.
   python youtube.py codigo CLIENT_ID        pide el código que el propietario escribe en google.com/device
   python youtube.py permiso CLIENT_ID       recoge el permiso cuando ya se ha aceptado
+  python youtube.py renovar                 alarga el permiso ya concedido
   python youtube.py canal                   muestra a qué canal da acceso (comprobar SIEMPRE antes de subir)
   python youtube.py subir video.mp4 datos.json     sube en PRIVADO y escribe el identificador
   python youtube.py estado ID
@@ -29,6 +30,8 @@ if c=='codigo':
     d=js(pide('https://oauth2.googleapis.com/device/code',q.urlencode({'client_id':a[0],'scope':A+'/auth/youtube'}).encode()));guarda({'device_code':d['device_code']});print('Página:',d['verification_url'],'Código:',d['user_code'],'Caduca en',d['expires_in']//60,'min')
 elif c=='permiso':
     d=js(pide('https://oauth2.googleapis.com/token',q.urlencode({'device_code':json.load(open(TK))['device_code'],'grant_type':'urn:ietf:params:oauth:grant-type:device_code'}).encode()));guarda(d);print('Permiso recibido. Caduca en',d['expires_in']//60,'min')
+elif c=='renovar':
+    v=json.load(open(TK));d=js(pide('https://oauth2.googleapis.com/token',q.urlencode({'refresh_token':v['refresh_token'],'grant_type':'refresh_token'}).encode()));guarda({**v,**d});print('Permiso renovado. Caduca en',d['expires_in']//60,'min')
 elif c=='canal':
     for i in js(pide(A+'/youtube/v3/channels?part=snippet,status,statistics&mine=true',h=tok())).get('items',[]): print(i['id'],i['snippet']['title'],i['status'],i['statistics'])
 elif c=='subir':

@@ -24,3 +24,8 @@ R22 | Roksandic, M. et al. (2022). Resolving the "muddle in the middle": The cas
 - Que el bifaz pudo caer al pozo mientras alguien lo llevaba lo reconocen los propios C06 en las conclusiones.
 - S15 usa el recuento de 28; el guion pone 29 (B21).
 - A24 y S24 los firma en buena parte el mismo equipo que excava la Sima. E18 es de otro grupo.
+
+## Notas de la producción
+- La narración es el guion aprobado, sin cambios.
+- Los grupos de edad de la escena 3 (1, 9, 9, 5 y 4 individuos) son los de C06.
+- Son esquemas, y así se avisa en pantalla: el corte del pozo, la planta de la sala, los cráneos, la posición de las marcas y las barras del estudio de 2018, que no son sus datos.

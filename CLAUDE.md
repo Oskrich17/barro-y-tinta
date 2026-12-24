@@ -31,6 +31,7 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 - Piloto: miniatura puesta. Pendientes los subtítulos (a mano en Studio) y revisar un aviso en rojo en la descripción.
 - Correcciones al guion posteriores a la aprobación: ver el final de fuentes.md.
 - Subtítulos: la API no los admite con este tipo de permiso; se suben a mano en YouTube Studio.
+- T01E02 «El caníbal de la Gran Dolina»: guion escrito y pendiente de la aprobación del propietario; no producir antes. Pendientes de fuentes al final de su fuentes.md.
 - Pendiente: marca (OEPM) y dominio.
 
 ## Avisos

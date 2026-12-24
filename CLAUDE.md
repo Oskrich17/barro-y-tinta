@@ -22,7 +22,9 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 
 ## Estado
 - Fases 1 y 2 terminadas. Fase 3: minuto de prueba aprobado.
-- Pendiente: leer los artículos completos del piloto; dibujar el fragmento ATE7-1 según las figuras publicadas; marca (OEPM) y dominio.
+- Repositorio creado. Guion del piloto (episodios/T01E01/guion.md) escrito y pendiente de la aprobación del propietario: no producir el vídeo antes.
+- fuentes.md indica qué se ha leído de cada fuente. pagina.py genera la página de lectura.
+- Pendiente antes de grabar: fuente sobre la orientación magnética de los sedimentos (clave PEND); texto completo de G24, W20 y N25; dibujar ATE7-1 según las figuras publicadas; marca (OEPM) y dominio.
 
 ## Avisos
 - El repositorio es público: no subir nada confidencial, credenciales ni datos personales.

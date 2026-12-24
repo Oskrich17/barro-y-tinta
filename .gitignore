@@ -4,3 +4,4 @@ __pycache__/
 .env
 *secret*.json
 *token*.json
+episodios/*/pagina.html

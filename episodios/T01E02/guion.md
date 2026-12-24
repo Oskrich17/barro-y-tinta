@@ -97,7 +97,7 @@ Imagen: tablero con las fichas de edad de la escena 7. Entran fichas grandes y e
 - Recuerda en qué se apoyaba la primera hipótesis: en que casi todas las víctimas eran niños. {I S12}
 - La investigadora que firmaba aquel estudio, Palmira Saladié, coordina hoy la excavación de esa capa. Y lo dice ella misma: tener sobre todo restos infantiles y juveniles había condicionado la interpretación. {H N26 S12}
 - Eso no significa que la hipótesis haya caído. Tampoco demuestra la otra. Significa que hay que volver a hacer las cuentas. {I N26}
-- Y hacerlas con prudencia. Son notas de prensa, no estudios publicados. El propio comunicado dice en una línea hasta seis adultos, y en otra, al menos seis. {H N26}
+- Y hacerlas con prudencia. Lo de este verano, como la vértebra del principio, lo conocemos por notas de prensa, no por estudios publicados. El propio comunicado dice en una línea hasta seis adultos, y en otra, al menos seis. {H N26 N25}
 
 ## 11. Contar a los muertos
 Imagen: fragmentos que se agrupan de tres maneras distintas, con los números 11, 8 y 13-15. Corte de la cueva con dos flechas de entrada.
@@ -117,4 +117,4 @@ Imagen: cuatro tarjetas de certeza. Vuelve la vértebra, ahora entera y sin marc
 - El caníbal de la Gran Dolina no era una bestia escondida en una cueva. Hasta donde sabemos, era uno de ellos. Tallaba piedra, comía ciervos y vivía en grupo. {I C10 S12}
 - La criatura de la vértebra tampoco era solo una presa. Vivió, por lo menos, dos años. A esa edad nadie sobrevive sin cuidados. {I N25}
 - Así que, en el mismo lugar, cabe quien la cuidó y cabe quien la cortó. Si eran o no las mismas manos es, justamente, lo que no sabemos. {P R19 S12}
-- Las fuentes están en la descripción. En el próximo episodio seguimos en Atapuerca, unos cientos de miles de años después. Un pozo, veintiocho cuerpos y una pregunta: ¿quién los dejó allí? {N}
+- Las fuentes están en la descripción. En el próximo episodio seguimos en Atapuerca, unos cientos de miles de años después. Un pozo, veintinueve cuerpos y una pregunta: ¿quién los dejó allí? {N}

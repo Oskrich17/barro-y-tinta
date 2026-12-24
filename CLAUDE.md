@@ -22,6 +22,8 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 
 ## Cómo se produce un episodio (en episodios/TxxEyy, siguiendo este orden)
 1. guion.md aprobado y fuentes.md. 2. voz.py (narración) y asr.py (comprobación). 3. tiempos.py crea tiempos.js. 4. Escenas en escenas1.js y escenas2.js, sobre motor.js y dibujos.js. 5. `node render.js prueba` y `node render.js hoja` para revisar. 6. sonido.py, subs.py y descripcion.py. 7. `node render.js seg` en cuatro tramos paralelos; unir y montar con ffmpeg. 8. Revisar el montaje: duración, volumen (cerca de -14 LUFS), tramos negros y transcripción de la mezcla.
+- Desde T01E02, cada episodio reutiliza ../T01E01/motor.js, dibujos.js, lib, voz.py y asr.py; las piezas nuevas van en dibujos2.js y siluetas2.js del episodio.
+- En las escenas, usar siempre el tiempo relativo (t-a) para mover cosas: con t absoluto se salen de la pantalla.
 - WAV, segmentos y vídeo final no se guardan en el repositorio: se regeneran.
 
 ## Estado
@@ -31,7 +33,7 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 - Piloto: miniatura puesta. Pendientes los subtítulos (a mano en Studio) y revisar un aviso en rojo en la descripción.
 - Correcciones al guion posteriores a la aprobación: ver el final de fuentes.md.
 - Subtítulos: la API no los admite con este tipo de permiso; se suben a mano en YouTube Studio.
-- T01E02 «El caníbal de la Gran Dolina»: guion escrito y pendiente de la aprobación del propietario; no producir antes. Pendientes de fuentes al final de su fuentes.md.
+- T01E02 «El caníbal de la Gran Dolina»: guion aprobado y vídeo producido; pendiente de que el propietario apruebe el vídeo. No subirlo en abierto antes. Cambios posteriores al guion: final de su fuentes.md.
 - Pendiente: marca (OEPM) y dominio.
 
 ## Avisos

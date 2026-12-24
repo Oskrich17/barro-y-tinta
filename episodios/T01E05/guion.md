@@ -97,7 +97,7 @@ Imagen: el mismo mapa. Una línea azul sigue el Ebro. Al sur quedan tres puntos 
 ## 10. La mujer de la cantera
 Imagen: vuelve el cráneo de 1848. De él sale una hélice que se conecta primero con puntos antiguos de Bélgica y Alemania, y después con un punto del sur de Francia: Thorin.
 - ¿Y el cráneo de la cantera? ¿Podría ser ella la última? {N}
-- Ella, sí. En dos mil diecinueve se leyó parte de su ADN, y era una mujer. El niño era un varón. {H B19}
+- Digo ella porque en dos mil diecinueve se leyó parte de su ADN, y era una mujer. El niño era un varón. {H B19}
 - Se parecía más a neandertales de hace ciento veinte mil años, de Bélgica y Alemania, que a los de El Sidrón. {H B19}
 - La conclusión fue que era antigua. Anterior a ellos. {I B19}
 - Pero en dos mil veinticuatro apareció un pariente inesperado. Lo llaman Thorin, y vivió en el sur de Francia hace entre cincuenta mil y cuarenta y dos mil años. {I T24}

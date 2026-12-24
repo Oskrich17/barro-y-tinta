@@ -31,3 +31,4 @@ N26 | Bossoms Mesa, A. et al. (2026). Genetic diversity of late Neanderthals in 
 - F06, G14, A12, P14, S08 y C13 los firman, en todo o en parte, investigadores del proyecto de Gibraltar. Z06, Z17, W13, H14, T24 y D26 son de otros grupos.
 - Se han dejado fuera las noticias de 2026 sobre una «cámara sellada con los últimos neandertales» en Vanguard: solo se han visto en prensa, y no se ha encontrado un estudio detrás. También el horno de alquitrán de Vanguard (2024), del que no se ha podido leer el artículo.
 - Sobre el Gibraltar de hoy solo se dice que es territorio británico, como en C13. El episodio no entra en la disputa actual.
+- Cambio posterior a la aprobación del guion, solo de redacción: la frase 10_02 pasó de «Ella, sí. En dos mil diecinueve se leyó parte de su ADN…» a «Digo ella porque en dos mil diecinueve se leyó parte de su ADN, y era una mujer». Los datos son los mismos.

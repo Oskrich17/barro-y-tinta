@@ -36,7 +36,7 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 - T01E02 «El caníbal de la Gran Dolina» publicado en abierto con aprobación del propietario: https://www.youtube.com/watch?v=rdhWJLPVPXw. Miniatura puesta; subtítulos pendientes, a mano en Studio. Cambios posteriores al guion: final de su fuentes.md.
 - T01E03 «La Sima de los Huesos» publicado en abierto con aprobación del propietario: https://www.youtube.com/watch?v=HsiLpKFLkx0. Miniatura puesta; subtítulos pendientes, a mano en Studio. Piezas nuevas en dibujos3.js y siluetas3.js: pozo, cráneos, mandíbula, bifaz.
 - T01E04 publicado: WFKDn-VvYFQ, y su short pN7kc3mHYR0 (24-12-2026). La descripción de YouTube no puede pasar de 5.000 bytes.
-- T01E05 (Gibraltar, «¿El último neandertal?») y su short: guiones escritos el 24-12-2026, a la espera de aprobación. No producir hasta tenerla.
+- T01E05 (Gibraltar, «¿El último neandertal?») y su short: guiones escritos el 24-12-2026, aprobados por el propietario el mismo día. Vídeos producidos, pendientes de aprobación para publicar. Tras voz.py hay que pasar pron.py (nombres portugueses). Al publicar, poner el ID del vídeo en shorts/metadatos.py (dice PENDIENTE).
 - Shorts aprobados y subidos: T01E01 heQyLEfXVUc (público), T01E02 GlEGhqbhmw0 (24-12-2026, 18:00 UTC), T01E03 2KHRxYM1Cyk (24-12-2026, 18:00 UTC). Todo en shorts/. El «vídeo relacionado» se pone a mano en Studio. Las fechas las cambió la persona dueña del canal. Norma suya: desde el T01E04, cada vídeo sale a la vez que su short; se preparan y se aprueban juntos.
 - Pendiente: marca (OEPM) y dominio.
 

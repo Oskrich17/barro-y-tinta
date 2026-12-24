@@ -1,0 +1,11 @@
+// node render.js N hoja salida.jpg t1 t2... | N seg ini fin salida.mp4 | N prueba | N foto t salida.jpg   (N = 1, 2 o 3)
+// Usa las piezas de los episodios con el lienzo en vertical
+const{chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs'),path=require('path');const[,,n,m,...a]=process.argv,FPS=30,E=f=>fs.readFileSync(path.join(__dirname,'..','episodios',f),'utf8');
+(async()=>{const br=await chromium.launch(),p=await br.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('file://'+__dirname+'/escena.html');
+const j=['T01E01/lib/d3-array.min.js','T01E01/lib/d3-geo.min.js','T01E01/lib/geo.js','T01E01/lib/europa.js','T01E01/lib/siluetas.js','T01E01/motor.js','T01E02/siluetas2.js','T01E03/siluetas3.js','T01E01/dibujos.js','T01E02/dibujos2.js','T01E03/dibujos3.js'].map(f=>E(f).replace('W=1920,H=1080','W=1080,H=1920')).concat(['tiempos.js','escenas.js'].map(f=>fs.readFileSync(path.join(__dirname,f),'utf8')));for(const s of j)await p.addScriptTag({content:s});await p.evaluate(()=>window.ready);await p.evaluate(n=>carga(n),n);
+const guarda=(d,f)=>fs.writeFileSync(f,Buffer.from(d.split(',')[1],'base64'));
+if(m=='hoja')guarda(await p.evaluate(T=>{const C=6,w=300,h=533,o=document.createElement('canvas');o.width=C*w;o.height=Math.ceil(T.length/C)*h;const q=o.getContext('2d');T.forEach((t,i)=>{render(t);q.drawImage(cv,(i%C)*w,Math.floor(i/C)*h,w,h)});return o.toDataURL('image/jpeg',.88)},a.slice(1).map(Number)),a[0]);
+else if(m=='foto')guarda(await p.evaluate(t=>{render(t);return cv.toDataURL('image/jpeg',.93)},+a[0]),a[1]);
+else if(m=='prueba')console.log(await p.evaluate(()=>{const r=[];for(let t=0;t<DUR;t+=.25)try{render(t)}catch(e){r.push(t+' '+e.message)}return DUR+' s, '+(r.slice(0,9).join('\n')||'sin errores')}));
+else{const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate',FPS,'-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','18','-threads','1','-pix_fmt','yuv420p',a[2]],{stdio:['pipe',1,2]}),N=await p.evaluate(()=>Math.ceil(DUR*30));for(let i=+a[0];i<Math.min(+a[1],N);i++){const d=await p.evaluate(t=>{render(t);return cv.toDataURL('image/jpeg',.92).split(',')[1]},i/FPS);if(!ff.stdin.write(Buffer.from(d,'base64')))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r))}
+await br.close()})()

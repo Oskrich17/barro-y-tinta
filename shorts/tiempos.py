@@ -1,0 +1,11 @@
+# Tiempos de los shorts a partir de la voz. python tiempos.py VOCES
+import re,sys,json,soundfile as sf
+C={'T13':'Toro-Moyano et al. 2013','H25':'Huguet et al. 2025','G24':'Gibert et al. 2024','N25':'Equipo de Atapuerca, 2025','S12':'Saladié et al. 2012','C10':'Carbonell et al. 2010','R19':'Rodríguez et al. 2019','A24':'Arsuaga et al. 2024','B21':'Bermúdez de Castro et al. 2021','A14':'Arsuaga et al. 2014','C06':'Carbonell y Mosquera 2006','S15':'Sala et al. 2015','E18':'Egeland et al. 2018'}
+R={};s=0
+for l in open('guion.md'):
+    if l.startswith('## '): s+=1;i=0;t=.25;R[s]={'P':{}}
+    m=re.match(r'- (.*) \{(\w)((?: \w+)*)\}',l)
+    if m:
+        i+=1;q=f'{s:02d}_{i:02d}';d=sf.info(f'{sys.argv[1]}/{q}.wav').duration
+        R[s]['P'][q]=dict(t=round(t,2),d=round(d,2),c=m[2],f=[C[x] for x in m[3].split()],x=m[1]);t+=d+.32;R[s]['D']=round(t+1.9,2)
+open('tiempos.js','w').write('const TS='+json.dumps(R,ensure_ascii=False)+';\n');print({k:v['D'] for k,v in R.items()})

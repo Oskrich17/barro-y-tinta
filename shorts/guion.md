@@ -50,3 +50,13 @@ Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fu
 - ¿Quién encendió ese fuego? El carbón no lo dice. {I Z06}
 - Hoy se discute si en el sur duraron hasta hace unos treinta y siete mil años. {I Z17 W13}
 - Las pistas del último neandertal, en el vídeo completo. {N}
+
+## 6. ¿Este niño era medio neandertal?
+- Este niño murió hace veintiocho mil años, en Portugal. Lo enterraron teñido de rojo. {H L25 D99}
+- Tenía cuatro o cinco años, y una concha perforada junto al cuello. {H D99 L25}
+- Y un cuerpo desconcertante. La barbilla, como la nuestra. Las piernas, cortas, como las de un neandertal. {I D99}
+- ¿Uno de sus padres era neandertal? No. Llevaban miles de años desaparecidos. {I T99 H20}
+- Sus descubridores vieron la huella de una mezcla muy antigua. {I D99}
+- Sus críticos, un niño moderno y robusto. Nada más. {I T99}
+- Hoy sabemos que hubo mezcla. En él, sigue sin probarse. {I F15 L25}
+- La historia completa, en el vídeo del canal. {N}

@@ -26,9 +26,10 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 
 ## Estado
 - Fases 1 y 2 terminadas. Minuto de prueba y guion del piloto aprobados.
-- Piloto T01E01 producido y pendiente de la revisión del propietario. No publicado.
+- Piloto T01E01 aprobado por el propietario, que ha pedido publicarlo en abierto. Pendiente de conectar YouTube (publicar/youtube.py: permiso con código en google.com/device). Subir en privado, comprobar canal y procesado, y pasar a público. La aprobación vale solo para este vídeo.
 - Correcciones al guion posteriores a la aprobación: ver el final de fuentes.md.
-- Pendiente: marca (OEPM) y dominio; fases 4 y 5 (conexión con YouTube, con permiso).
+- Subtítulos: la API no los admite con este tipo de permiso; se suben a mano en YouTube Studio.
+- Pendiente: marca (OEPM) y dominio.
 
 ## Avisos
 - El repositorio es público: no subir nada confidencial, credenciales ni datos personales.

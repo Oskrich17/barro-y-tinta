@@ -1,0 +1,6 @@
+prueba-01/mezcla.wav
+node_modules/
+__pycache__/
+.env
+*secret*.json
+*token*.json

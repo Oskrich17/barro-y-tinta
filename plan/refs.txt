@@ -1,0 +1,173 @@
+huguet|Huguet et al., Nature (2025), DOI 10.1038/s41586-025-08681-0
+gibert|Gibert et al., datación magnetoestratigráfica de Orce, Earth-Science Reviews (2024)
+carbonell|Carbonell et al., «The first hominin of Europe», Nature (2008)
+toro|Toro-Moyano et al., diente de Barranco León, Journal of Human Evolution (2013)
+bermudez|Bermúdez de Castro et al., Homo antecessor, Science (1997)
+fernandezjalvo|Fernández-Jalvo et al., canibalismo en TD6, Journal of Human Evolution (1999)
+arsuaga|Arsuaga et al., «Neandertal roots», Science (2014)
+meyer|Meyer et al., ADN nuclear de la Sima, Nature (2016)
+rosas|Rosas et al., El Sidrón, PNAS (2006)
+villaverde|V. Villaverde, estudios sobre Paleolítico y arte mediterráneo
+hoffmann|Hoffmann et al., dataciones U-Th, Science (2018)
+white|White et al., respuesta crítica, Journal of Human Evolution (2020)
+sautuola|Sanz de Sautuola, Breves apuntes (1880)
+cartailhac|Cartailhac, «Mea culpa d'un sceptique» (1902)
+straus|Straus y González Morales, cueva de El Mirón
+olalde|Olalde et al., historia genómica de la península, Science (2019)
+rojo|Rojo, Garrido y García (eds.), El Neolítico en la península ibérica
+unescoant|UNESCO, expediente Dólmenes de Antequera (2016)
+cintas|Cintas-Peña et al., Valencina, Scientific Reports (2023)
+chapman|R. Chapman, Emerging Complexity
+lull|Lull et al., La Almoloya, Antiquity (2021)
+unescomen|UNESCO, expediente Menorca Talayótica (2023)
+aubet|M. E. Aubet, Tiro y las colonias fenicias de Occidente
+estrabon|Estrabón, Geografía, libro III
+celestino|Celestino y López-Ruiz, Tartessos and the Phoenicians in Iberia
+herodoto|Heródoto, Historias
+ruizmolinos|A. Ruiz y M. Molinos, Los íberos
+velaza|J. Velaza, estudios de epigrafía ibérica; banco de datos Hesperia
+man|Museo Arqueológico Nacional, fichas de colección
+lorrio|A. Lorrio, Los celtíberos
+irulegi|Aiestaran et al., mano de Irulegi, Antiquity (2024)
+polibio|Polibio, Historias
+livio|Tito Livio, Historia de Roma
+bellon|Bellón et al., arqueología de la batalla de Baécula
+apiano|Apiano, Iberia
+richardson|J. S. Richardson, Hispania y los romanos
+jimeno|A. Jimeno, trabajos sobre Numancia
+plutarco|Plutarco, Vida de Sertorio
+cesar|César, Guerra civil, y Bellum Hispaniense
+dion|Dion Casio, Historia romana
+floro|Floro, Epítome
+peralta|E. Peralta, Los cántabros antes de Roma
+diodoro|Diodoro Sículo, Biblioteca histórica, libro V
+keay|S. Keay, Roman Spain
+alvarezm|Museo Nacional de Arte Romano, publicaciones sobre Mérida
+plinio|Plinio el Viejo, Historia natural, libro XXXIII
+sanchezp|Sánchez-Palencia (ed.), Las Médulas
+tacito|Tácito, Anales
+irnitana|Lex Irnitana, edición crítica
+elvira|Actas del concilio de Elvira
+arce|J. Arce, El último siglo de la España romana
+kulikowski|M. Kulikowski, Late Roman Spain and Its Cities
+hidacio|Hidacio, Crónica
+collins|R. Collins, La España visigoda, 409–711
+garciam|L. A. García Moreno, Historia de España visigoda
+biclaro|Juan de Bíclaro, Crónica
+concilios|Vives (ed.), Concilios visigóticos e hispano-romanos
+isidoro|Isidoro de Sevilla, Etimologías e Historia de los godos
+liber|Liber Iudiciorum
+mozarabe|Crónica mozárabe de 754
+manzano|E. Manzano Moreno, Conquistadores, emires y califas
+kennedy|H. Kennedy, Muslim Spain and Portugal
+cortecalifa|E. Manzano Moreno, La corte del califa
+mezquita|Informes arqueológicos de la Mezquita-Catedral
+viguera|M. J. Viguera, Los reinos de taifas y las invasiones magrebíes
+castro|A. Castro, España en su historia; C. Sánchez-Albornoz, España, un enigma histórico
+arie|R. Arié, El reino nasrí de Granada
+laderogr|M. Á. Ladero Quesada, Granada. Historia de un país islámico
+cronast|Crónicas asturianas (Albeldense y Alfonso III)
+riossaloma|M. Ríos Saloma, La Reconquista: una construcción historiográfica
+garciafitz|F. García Fitz, La Reconquista
+calixtino|Códice Calixtino
+cortazar|J. Á. García de Cortázar, La época medieval
+bisson|T. N. Bisson, Historia de la Corona de Aragón
+fletcher|R. Fletcher, El Cid
+porrinas|D. Porrinas, El Cid. Historia y mito de un señor de la guerra
+historiaroderici|Historia Roderici
+compostelana|Historia Compostelana
+pallares|Pallares y Portela, La reina Urraca
+garciafitznavas|F. García Fitz, Las Navas de Tolosa
+fets|Jaime I, Llibre dels fets
+partidas|Alfonso X, Siete Partidas
+oncallaghan|J. F. O'Callaghan, El Rey Sabio
+valdeon|J. Valdeón, Los Trastámaras
+ayala|Pero López de Ayala, Crónicas
+baer|Y. Baer, Historia de los judíos en la España cristiana
+laderorc|M. Á. Ladero Quesada, La España de los Reyes Católicos
+perezrc|J. Pérez, Isabel y Fernando
+capitulaciones|Capitulaciones de Granada (1491)
+kamen|H. Kamen, La Inquisición española
+contreras|Contreras y Henningsen, estudio cuantitativo de causas inquisitoriales
+elliottimp|J. H. Elliott, La España imperial
+aram|B. Aram, La reina Juana
+colon|C. Colón, Diario, en transcripción de Las Casas
+elliottatl|J. H. Elliott, Imperios del mundo atlántico
+livibacci|M. Livi Bacci, Los estragos de la conquista
+lascasas|B. de las Casas, obras
+restall|M. Restall, Los siete mitos de la conquista española
+bernal|Bernal Díaz del Castillo, Historia verdadera, y fuentes nahuas del Códice Florentino
+hemming|J. Hemming, La conquista de los incas
+pigafetta|A. Pigafetta, Relación del primer viaje
+hanke|L. Hanke, La lucha por la justicia en la conquista de América
+parkerc|G. Parker, Carlos V. Una nueva vida del emperador
+perezcom|J. Pérez, La revolución de las Comunidades de Castilla
+parkerflandes|G. Parker, El ejército de Flandes y el Camino Español
+parkerf|G. Parker, Felipe II. La biografía definitiva
+braudel|F. Braudel, El Mediterráneo en la época de Felipe II
+armada|C. Martin y G. Parker, La Gran Armada
+dominguezvincent|Domínguez Ortiz y Vincent, Historia de los moriscos
+feros|A. Feros, El duque de Lerma
+elliottoliv|J. H. Elliott, El conde-duque de Olivares
+elliottcat|J. H. Elliott, La rebelión de los catalanes
+storrs|C. Storrs, La resistencia de la monarquía hispánica
+dominguezsoc|A. Domínguez Ortiz, La sociedad española en el siglo XVII
+martincasares|A. Martín Casares, estudios sobre esclavitud
+albareda|J. Albareda, La Guerra de Sucesión de España
+novissima|Decretos de Nueva Planta
+lynch|J. Lynch, La España del siglo XVIII
+gomezalfaro|A. Gómez Alfaro, La gran redada de gitanos
+marchena|J. Marchena, estudios sobre defensa de Indias
+herr|R. Herr, España y la revolución del siglo XVIII
+laparra|E. La Parra, Manuel Godoy
+fraser|R. Fraser, La maldita guerra de España
+esdaile|C. Esdaile, La guerra de la Independencia
+artolaafr|M. Artola, Los afrancesados
+const1812|Constitución de 1812 y Diario de Sesiones
+fontana|J. Fontana, La época del liberalismo
+lynchamer|J. Lynch, Las revoluciones hispanoamericanas
+laparrafer|E. La Parra, Fernando VII
+canal|J. Canal, El carlismo
+burdiel|I. Burdiel, Isabel II. Una biografía
+tomasv|F. Tomás y Valiente, El marco político de la desamortización
+nadal|J. Nadal, El fracaso de la Revolución industrial en España
+vilches|J. Vilches, estudios sobre el Sexenio
+piqueras|J. A. Piqueras, La revolución democrática
+varela|J. Varela Ortega, Los amigos políticos
+morenofrag|M. Moreno Fraginals, Cuba/España, España/Cuba
+balfour|S. Balfour, El fin del Imperio español
+alvarezj|J. Álvarez Junco, Mater dolorosa
+morenoluzon|Moreno Luzón y Núñez Seixas, Los colores de la patria
+ullman|J. C. Ullman, La Semana Trágica
+balfourabrazo|S. Balfour, Abrazo mortal
+gonzalezcalleja|E. González Calleja, La España de Primo de Rivera
+nash|M. Nash, trabajos de historia de las mujeres
+casanova|J. Casanova, República y guerra civil
+gilp|J. Gil Pecharromán, La Segunda República
+diario1931|Diario de Sesiones de las Cortes, 1931
+malefakis|E. Malefakis, Reforma agraria y revolución campesina
+payne|S. G. Payne, El colapso de la República
+villa|Álvarez Tardío y Villa, 1936. Fraude y violencia, con sus réplicas
+vinas|Á. Viñas, trilogía sobre la República en guerra
+moradiellos|E. Moradiellos, Historia mínima de la Guerra Civil española
+prestonhol|P. Preston, El holocausto español
+ruizj|J. Ruiz, El Terror Rojo
+beevor|A. Beevor, La guerra civil española
+southworth|H. Southworth, La destrucción de Guernica
+barciela|C. Barciela, estudios sobre autarquía y mercado negro
+riquer|B. de Riquer, La dictadura de Franco
+prestonfranco|P. Preston, Franco, caudillo de España
+moradiellosfr|E. Moradiellos, La España de Franco
+serrano|S. Serrano, Maquis
+fernandezs|G. Fernández Soldevilla, El terrorismo en España
+julia|S. Juliá, Transición
+powell|C. Powell, España en democracia
+cis|CIS e Infoelectoral, series electorales
+const1978|Constitución de 1978 y Diario de Sesiones
+lopezr|R. López Romo, Informe Foronda
+sentencia23f|Sentencias del 23-F (CSJM y Tribunal Supremo)
+tusell|J. Tusell, historia de la España actual
+sentencia11m|Sentencia 65/2007 de la Audiencia Nacional y casación del Supremo
+ine|INE, series históricas
+bde|Banco de España, informes sobre la crisis
+ts2019|Tribunal Supremo, sentencia 459/2019

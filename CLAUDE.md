@@ -35,7 +35,8 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 - Subtítulos: la API no los admite con este tipo de permiso; se suben a mano en YouTube Studio.
 - T01E02 «El caníbal de la Gran Dolina» publicado en abierto con aprobación del propietario: https://www.youtube.com/watch?v=rdhWJLPVPXw. Miniatura puesta; subtítulos pendientes, a mano en Studio. Cambios posteriores al guion: final de su fuentes.md.
 - T01E03 «La Sima de los Huesos» publicado en abierto con aprobación del propietario: https://www.youtube.com/watch?v=HsiLpKFLkx0. Miniatura puesta; subtítulos pendientes, a mano en Studio. Piezas nuevas en dibujos3.js y siluetas3.js: pozo, cráneos, mandíbula, bifaz.
-- Siguiente: T01E04, los neandertales de El Sidrón (sin empezar; primero guion y aprobación).
+- Siguiente: T01E04, los neandertales de El Sidrón (guion escrito, pendiente de aprobación; no producir antes).
+- En marcha: un short vertical por cada uno de los tres primeros episodios (carpeta shorts/); no subir sin aprobación.
 - Pendiente: marca (OEPM) y dominio.
 
 ## Avisos

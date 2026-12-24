@@ -1,0 +1,10 @@
+<!DOCTYPE html><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Archivo:wght@500;700;800&display=swap">
+<body style="margin:0"><canvas id="c" width="1920" height="1080"></canvas><script src="../T01E01/lib/d3-array.min.js"></script><script src="../T01E01/lib/d3-geo.min.js"></script><script src="../T01E01/lib/geo.js"></script><script src="../T01E01/lib/europa.js"></script><script src="../T01E01/lib/siluetas.js"></script><script src="tiempos.js"></script><script src="../T01E01/motor.js"></script><script src="../T01E02/siluetas2.js"></script><script src="../T01E03/siluetas3.js"></script><script src="siluetas4.js"></script><script src="../T01E01/dibujos.js"></script><script src="../T01E02/dibujos2.js"></script><script src="../T01E03/dibujos3.js"></script><script src="dibujos4.js"></script><script src="escenas1.js"></script><script src="escenas2.js"></script>
+<script>
+ES.sort((a,b)=>a.t-b.t);
+function pinta(e,t){g.save();g.globalAlpha=1;g.setLineDash([]);g.lineCap='butt';g.lineJoin='miter';e.f(t);g.restore()}
+function render(t){tt=t;g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.setLineDash([]);let i=ES.findIndex(e=>e.t>t);i=(i<0?ES.length:i)-1;if(i<0)i=0;const e=ES[i],k=p(t,e.t,e.t+.6);
+if(i&&k<1){pinta(ES[i-1],t);const d=i%2,x=lerp(-140,W+140,io(k));g.save();if(d){g.translate(W,0);g.scale(-1,1)}g.fillStyle=EN;g.fill(torn(x+26,i,46));g.clip(torn(x,i,46));if(d){g.translate(W,0);g.scale(-1,1)}pinta(e,t);g.restore()}else pinta(e,t);
+certeza(t);grain(t);if(t<.8)rect(`rgba(8,14,38,${1-p(t,.1,.8)})`);if(t>DUR-1.2)rect(`rgba(8,14,38,${p(t,DUR-1.2,DUR-.1)})`)}
+window.ready=Promise.all(['80px "Young Serif"','500 40px Archivo','700 40px Archivo','800 40px Archivo'].map(f=>document.fonts.load(f)));
+</script>

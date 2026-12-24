@@ -1,4 +1,4 @@
-# Shorts de los tres primeros episodios
+# Shorts
 Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fuente son las del episodio de origen.
 
 ## 1. ¿Quién llegó primero?
@@ -30,3 +30,13 @@ Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fu
 - Otro equipo no lo ve tan claro. Dice que aún no se puede descartar a los animales, ni a la naturaleza. {I E18}
 - Y más de la mitad sigue sin excavar. {H A24}
 - Las pruebas, y las dudas, en el vídeo completo. {N}
+
+## 4. ¿Quién se comió a estos neandertales?
+- Unos neandertales se comieron a otros. Pasó en una cueva de Asturias. ¿Quién lo hizo? {I R14}
+- Es El Sidrón. Allí había al menos trece, de hace unos cuarenta y nueve mil años. {H R14 R15}
+- Sus huesos tienen cortes de cuchillo de piedra. Y golpes para llegar al tuétano. {H R14 R06}
+- Pudo ser su propio grupo. O pudo ser otro. {P R14 L11}
+- Había hombres, mujeres y niños. Un estudio lo ve como canibalismo dentro del grupo. {I G25}
+- Pero un grupo entero también puede caer a manos de otro. {I}
+- ¿Fue comida, o un ritual? Quienes excavaron la cueva escriben que no se puede saber. {H R14}
+- Las pistas, en el vídeo completo. {N}

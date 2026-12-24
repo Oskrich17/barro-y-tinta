@@ -13,3 +13,4 @@
 - 2026-12-24 17:32 UTC: heQyLEfXVUc pasa a public
 - 2026-12-24 17:32 UTC: GlEGhqbhmw0 se publicará el 2026-12-27T11:00:00Z
 - 2026-12-24 17:32 UTC: 2KHRxYM1Cyk se publicará el 2026-12-30T11:00:00Z
+- 2026-12-24: quien lleva el canal reprograma en Studio GlEGhqbhmw0 y 2KHRxYM1Cyk para el 2026-12-24T18:00:00Z. Desde el T01E04, vídeo y short salen a la vez

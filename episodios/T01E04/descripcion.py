@@ -27,4 +27,9 @@ La voz es sintética. Las imágenes son ilustraciones y esquemas hechos por orde
 CRÉDITOS
 Siluetas de animales y plantas: colaboradores de Game Icons (https://game-icons.net), licencia CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), recoloreadas. Mapas: Natural Earth. Música y efectos: síntesis propia. Voz: Kokoro. Tipografías: Young Serif y Archivo.
 '''
+# YouTube admite 5.000 bytes: se abrevian algunos títulos
+for a,b in [('Investigación interdisciplinar de un grupo neandertal. ',''),('. Possible Further Evidence of Low Genetic Diversity in the El Sidrón Neandertal Group',''),('https://cambridge.org/core/journals/antiquity/article/doctors-chefs-or-hominin-animals-nonedible-plants-and-neanderthals/ADD79149945D2C7ACB38B7F1A8528269','Cambridge University Press'),(' Evidence for food, cooking, and medicinal plants entrapped in dental calculus',''),(' with a probable familial basis',''),(', a model moss species',''),(' in the Late Pleistocene of Northern Europe reveals Neandertals were targeted prey',''),(' of a late Neandertal sample',''),('Hecho: respaldado por pruebas publicadas. Interpretación: lectura razonada de los investigadores. Hipótesis: posible, sin confirmar. Leyenda: idea popular sin pruebas.','Hecho: con pruebas publicadas. Interpretación: lectura razonada. Hipótesis: posible, sin confirmar. Leyenda: idea popular sin pruebas.')]:
+    assert a in o,a;o=o.replace(a,b)
+o=o.replace('FUENTES\n','FUENTES (algunos títulos, abreviados)\n')
+assert len(o.encode())<4950,len(o.encode())
 open('descripcion.txt','w').write(o);print(len(o),'<' in o)

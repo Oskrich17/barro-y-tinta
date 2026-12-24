@@ -21,7 +21,7 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 - sherpa-onnx 1.13.x (la 2.x no incluye el módulo fonético), modelo kokoro-multi-lang-v1_0, lang=es, sin lexicon.
 
 ## Cómo se produce un episodio (en episodios/TxxEyy, siguiendo este orden)
-1. guion.md aprobado y fuentes.md. 2. voz.py (narración) y asr.py (comprobación). 3. tiempos.py crea tiempos.js. 4. Escenas en escenas1.js y escenas2.js, sobre motor.js y dibujos.js. 5. `node render.js prueba` y `node render.js hoja` para revisar. 6. sonido.py, subs.py y descripcion.py. 7. `node render.js seg` en cuatro tramos paralelos; unir y montar con ffmpeg. 8. Revisar el montaje: duración, volumen (cerca de -14 LUFS), tramos negros y transcripción de la mezcla.
+1. guion.md aprobado y fuentes.md. 2. voz.py (narración) y asr.py (comprobación). 3. tiempos.py crea tiempos.js. 4. Escenas en escenas1.js y escenas2.js, sobre motor.js y dibujos.js. 5. `node render.js prueba` y `node render.js hoja` para revisar. 6. sonido.py, subs.py y descripcion.py. 7. `node render.js seg` en cuatro tramos paralelos; unir y montar con ffmpeg. Audio: volume +2.6 dB, alimiter 0.74, AAC 320k con -aac_tns 0 (con los valores normales saltó un chasquido a 0 dBFS). 8. Revisar el montaje: duración, volumen (cerca de -14 LUFS), tramos negros y transcripción de la mezcla.
 - Desde T01E02, cada episodio reutiliza ../T01E01/motor.js, dibujos.js, lib, voz.py y asr.py; las piezas nuevas van en dibujos2.js y siluetas2.js del episodio.
 - En las escenas, usar siempre el tiempo relativo (t-a) para mover cosas: con t absoluto se salen de la pantalla.
 - WAV, segmentos y vídeo final no se guardan en el repositorio: se regeneran.

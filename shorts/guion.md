@@ -70,3 +70,13 @@ Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fu
 - Han buscado ADN en las manos de esa cueva. Nada. {H B26}
 - Así que la mano sigue sin dueño. {I W20 B26}
 - La historia completa, en el vídeo del canal. {N}
+
+## 8. ¿Por qué nadie creyó en Altamira?
+- Una niña levanta la cabeza en una cueva de Cantabria. Hay bisontes en el techo. {I MZ R97}
+- Su padre publica que podrían ser de la Edad de Piedra. Casi nadie le cree. {H R97 LY}
+- Un experto francés pregunta: si pintaron con fuego, ¿dónde está el humo? {H C2}
+- Y corre un rumor: los ha pintado un artista moderno. {H LY R97}
+- Años después aparecen dibujos en cuevas de Francia. Tapados por la cal. Y sin humo. {H C2 C4}
+- En mil novecientos dos, el sabio que dudó pide perdón: «Mea culpa». {H LY}
+- El padre llevaba catorce años muerto. {H R97}
+- La historia completa, en el vídeo del canal. {N}

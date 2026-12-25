@@ -24,3 +24,4 @@
 - 2026-12-24 18:56 UTC: subido en privado hUMDbPXR6FQ («¿Dónde vivió el último neandertal? #Shorts»)
 - 2026-12-24 18:56 UTC: I1DMuXk1Nag pasa a public
 - 2026-12-24 18:56 UTC: hUMDbPXR6FQ pasa a public
+- 2026-12-25 10:09 UTC: intento de subir T01E06 rechazado por YouTube (uploadLimitExceeded). No se subió nada; se reintenta más tarde

@@ -25,3 +25,13 @@
 - 2026-12-24 18:56 UTC: I1DMuXk1Nag pasa a public
 - 2026-12-24 18:56 UTC: hUMDbPXR6FQ pasa a public
 - 2026-12-25 10:09 UTC: intento de subir T01E06 rechazado por YouTube (uploadLimitExceeded). No se subió nada; se reintenta más tarde
+- 2026-12-25 15:37 UTC: subido en privado XJPT_XgFJkA («¿Era medio neandertal? El niño del Lapedo y los primeros humanos modernos»)
+- 2026-12-25 15:37 UTC: miniatura puesta en XJPT_XgFJkA
+- 2026-12-25 15:37 UTC: subido en privado lKIfXVQ9wrw («¿Este niño era medio neandertal? #Shorts»)
+- 2026-12-25 15:38 UTC: subido en privado MHzODGX-GCg («¿Pintaron los neandertales? La mano de Maltravieso y la pelea por su fecha»)
+- 2026-12-25 15:38 UTC: miniatura puesta en MHzODGX-GCg
+- 2026-12-25 15:38 UTC: subido en privado 5tE3bKZDT3Y («¿Esta mano es de un neandertal? Cáceres, hace 66.000 años (o no) #Shorts»)
+- 2026-12-25 15:38 UTC: XJPT_XgFJkA se publicará el 2026-12-26T11:00:00Z
+- 2026-12-25 15:38 UTC: lKIfXVQ9wrw se publicará el 2026-12-26T11:00:00Z
+- 2026-12-25 15:38 UTC: MHzODGX-GCg se publicará el 2026-12-28T11:00:00Z
+- 2026-12-25 15:38 UTC: 5tE3bKZDT3Y se publicará el 2026-12-28T11:00:00Z

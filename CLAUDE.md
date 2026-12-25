@@ -3,7 +3,8 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 
 ## Decisiones aprobadas
 - Nombre e identidad: Barro y Tinta. Barro #d9552b, tinta #12235a, engobe #ffe8da, blanco. Young Serif y Archivo.
-- Orden mixto: tres episodios cronológicos y uno «cumbre». Un vídeo cada dos semanas al principio.
+- Orden mixto: tres episodios cronológicos y uno «cumbre».
+- Calendario pedido por el propietario el 25-12-2026: episodio y short juntos, uno cada dos días a las 12:00 peninsular (11:00 UTC). T01E06, 26-12; T01E07, 28-12; T01E08, 30-12; T01E09, 1-1-2027; T01E10, 3-1. Cada guion y cada vídeo se aprueban antes de programarlos.
 - Trabajo en la nube. El minuto de prueba está aprobado como nivel visual de referencia.
 - Voz: sintética, no la del propietario; elección delegada en Claude. Actual: Kokoro v1.0, em_alex (locutor 29), velocidad 0,95.
 - Motor: escena.html (canvas) + render.js + ffmpeg. Remotion solo si se queda corto.

@@ -60,3 +60,13 @@ Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fu
 - Sus críticos, un niño moderno y robusto. Nada más. {I T99}
 - Hoy sabemos que hubo mezcla. En él, sigue sin probarse. {I F15 L25}
 - La historia completa, en el vídeo del canal. {N}
+
+## 7. ¿Esta mano es de un neandertal?
+- Esta mano está en una cueva de Cáceres. Y puede que no sea de los nuestros. {P H18}
+- La cubre una costra de cal. En dos mil dieciocho la fecharon: más de sesenta y seis mil años. {H H18 O26}
+- Entonces, aquí solo había neandertales. {I H18}
+- Pero cuarenta y cuatro especialistas firmaron en contra. {H W20}
+- El agua puede llevarse parte del uranio de la costra. Y entonces parece más vieja de lo que es. {H W20}
+- Han buscado ADN en las manos de esa cueva. Nada. {H B26}
+- Así que la mano sigue sin dueño. {I W20 B26}
+- La historia completa, en el vídeo del canal. {N}

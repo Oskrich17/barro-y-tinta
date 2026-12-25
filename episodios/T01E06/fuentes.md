@@ -24,3 +24,7 @@ V23 | Villalba-Mouco, V. et al. (2023). A 23,000-year-old southern Iberian indiv
 - La distancia entre Goyet y Malalmuerzo, unos 1.600 km en línea recta, es cálculo propio.
 - No se ha encontrado ADN del niño del Lapedo en los estudios leídos. No se afirma que nadie lo haya intentado.
 - L25 y D99 comparten varios autores, entre ellos quienes excavaron la tumba. T99, F15, F16, S24, P23 y V23 son de otros grupos.
+- En pantalla se añade que la última glaciación terminó hace unos 11.700 años. Es la fecha convencional del inicio del Holoceno, no procede de los estudios citados.
+- En pantalla, «Lo conocido» del oeste peninsular se dibuja desde hace unos 33.800 años: H20 habla de unos 5.000 años de diferencia y cita Cardina en torno a 33.600.
+- La línea «300 puntos» usa una de las estimaciones de S24 (unos 300; intervalo 242-374).
+- El collar de la Cova Foradada es imaginado y está avisado en pantalla.

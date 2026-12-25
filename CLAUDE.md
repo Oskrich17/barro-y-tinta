@@ -37,7 +37,7 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 - T01E03 «La Sima de los Huesos» publicado en abierto con aprobación del propietario: https://www.youtube.com/watch?v=HsiLpKFLkx0. Miniatura puesta; subtítulos pendientes, a mano en Studio. Piezas nuevas en dibujos3.js y siluetas3.js: pozo, cráneos, mandíbula, bifaz.
 - T01E04 publicado: WFKDn-VvYFQ, y su short pN7kc3mHYR0 (24-12-2026). La descripción de YouTube no puede pasar de 5.000 bytes.
 - T01E05 «¿El último neandertal vivió en Gibraltar?» publicado con aprobación del propietario: I1DMuXk1Nag, y su short hUMDbPXR6FQ (24-12-2026). Miniatura puesta; subtítulos y «vídeo relacionado», a mano en Studio. Tras voz.py hay que pasar pron.py (nombres portugueses). 
-- T01E06 «Los primeros como nosotros» (niño del Lapedo) y su short: guiones escritos el 24-12-2026, pendientes de aprobación del propietario.
+- T01E06 «Los primeros como nosotros» (niño del Lapedo) y su short: guiones aprobados por el propietario el 24-12-2026; vídeo, short y miniatura producidos el 25-12-2026, pendientes de su aprobación. Título de YouTube propuesto en youtube.json. En shorts/metadatos.py, cambiar PENDIENTE por el identificador del vídeo antes de subir el short.
 - Shorts aprobados y subidos: T01E01 heQyLEfXVUc (público), T01E02 GlEGhqbhmw0 (24-12-2026, 18:00 UTC), T01E03 2KHRxYM1Cyk (24-12-2026, 18:00 UTC). Todo en shorts/. El «vídeo relacionado» se pone a mano en Studio. Las fechas las cambió la persona dueña del canal. Norma suya: desde el T01E04, cada vídeo sale a la vez que su short; se preparan y se aprueban juntos.
 - Pendiente: marca (OEPM) y dominio.
 

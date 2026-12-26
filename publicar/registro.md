@@ -35,3 +35,8 @@
 - 2026-12-25 15:38 UTC: lKIfXVQ9wrw se publicará el 2026-12-26T11:00:00Z
 - 2026-12-25 15:38 UTC: MHzODGX-GCg se publicará el 2026-12-28T11:00:00Z
 - 2026-12-25 15:38 UTC: 5tE3bKZDT3Y se publicará el 2026-12-28T11:00:00Z
+- 2026-12-26 00:01 UTC: subido en privado bUteMQmZAuc («Altamira: los bisontes que nadie quiso creer»)
+- 2026-12-26 00:01 UTC: miniatura puesta en bUteMQmZAuc
+- 2026-12-26 00:01 UTC: subido en privado FVd3qIc9_60 («¿Por qué nadie creyó en Altamira? #Shorts»)
+- 2026-12-26 00:01 UTC: bUteMQmZAuc se publicará el 2026-12-30T11:00:00Z
+- 2026-12-26 00:01 UTC: FVd3qIc9_60 se publicará el 2026-12-30T11:00:00Z

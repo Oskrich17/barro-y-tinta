@@ -80,3 +80,13 @@ Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fu
 - En mil novecientos dos, el sabio que dudó pide perdón: «Mea culpa». {H LY}
 - El padre llevaba catorce años muerto. {H R97}
 - La historia completa, en el vídeo del canal. {N}
+
+## 9. ¿Vivían en cavernas?
+- Hay una casa dentro de esta cueva de Cantabria. Tiene más de diecisiete mil años. {I P26}
+- Es un corro de piedras, con el fuego en el centro. Cinco metros cuadrados. {H P26}
+- La entrada se hundió, y el suelo quedó casi intacto. Con la basura encima. {H P26}
+- Ciervo, caballo y hasta lapas. El mar estaba a doce kilómetros. {H P26}
+- Los huesos grandes aparecen en los bordes. Los apartaban para no pisarlos. {I P26}
+- Entre ellos hay un diente de cabra con un agujero. Era un adorno. {I P26}
+- ¿Harapos? Tampoco. En Europa ya cosían con agujas de hueso. {H G24}
+- La historia completa, en el vídeo del canal. {N}

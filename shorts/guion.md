@@ -90,3 +90,13 @@ Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fu
 - Entre ellos hay un diente de cabra con un agujero. Era un adorno. {I P26}
 - ¿Harapos? Tampoco. En Europa ya cosían con agujas de hueso. {H GI24}
 - La historia completa, en el vídeo del canal. {N}
+
+## 10. ¿Qué calzaban hace seis mil años?
+- Estas sandalias tienen más de seis mil años. Y son de Granada. {H AL23}
+- En mil ochocientos cincuenta y siete, unos mineros abrieron un hueco en la roca. Dentro había cuerpos, cestas y sandalias. {H AL23}
+- ¿Qué hicieron? Según se contó, quemaron parte para alimentar la caldera. {H AL23}
+- Se salvaron veintidós. Son de esparto, machacado para que fuera cómodo. {I AL23}
+- Las llevaban los primeros agricultores. {I AL23}
+- Algunas están gastadas. Otras, sin estrenar. {H AL23}
+- Quizá las hicieron para acompañar a sus muertos. {P AL23}
+- La historia completa, en el vídeo del canal. {N}

@@ -30,13 +30,13 @@ Imagen: amanecer frío. Un valle abierto, una manada de caballos y ciervos a lo 
 
 ## 4. Vestirse
 Imagen: unas manos en silueta cosen piel con una aguja de hueso. Se ve el ojo de la aguja y el hilo de tendón. Al lado, un hueso con filas de puntos.
-- Hay que abrigarse. Olvida el trapo de piel colgado de un hombro. {I G24 D23}
-- En Europa occidental se usaban agujas de hueso, con su ojo para el hilo, desde hacía miles de años. {H G24}
-- Las había finas y las había gruesas. Quizá, cada una para una costura distinta. {I G24}
-- Un equipo propone que las más delicadas servían para coser ropa interior. Capas, como hacemos hoy. {P G24}
+- Hay que abrigarse. Olvida el trapo de piel colgado de un hombro. {I GI24 D23}
+- En Europa occidental se usaban agujas de hueso, con su ojo para el hilo, desde hacía miles de años. {H GI24}
+- Las había finas y las había gruesas. Quizá, cada una para una costura distinta. {I GI24}
+- Un equipo propone que las más delicadas servían para coser ropa interior. Capas, como hacemos hoy. {P GI24}
 - Y coser cuero es más antiguo todavía. En Gavà, junto a Barcelona, hay un hueso con filas de pinchazos de hace casi cuarenta mil años. {H D23}
 - Sus autores creen que era una base para agujerear cuero. {I D23}
-- La ropa no se ha conservado. La conocemos por sus herramientas. {I G24 D23}
+- La ropa no se ha conservado. La conocemos por sus herramientas. {I GI24 D23}
 
 ## 5. Salir a buscar comida
 Imagen: ciervo y caballo dibujados con línea grabada. Cada pieza de su cuerpo se ilumina según llega a la cabaña. Al fondo, un cervatillo.
@@ -110,6 +110,6 @@ Imagen: cuatro tarjetas de certeza. La brasa del principio se apaga y queda el c
 - Es un hecho que allí se encendió fuego, se cortó carne y se rompieron huesos hace algo más de diecisiete mil años. {H P26}
 - Es una interpretación, muy bien apoyada, que aquello fue una casa. {I P26}
 - Es una hipótesis para qué servía cada rincón, y si dormía un perro al lado del fuego. {P P26 B26P}
-- Y es leyenda la imagen de siempre: harapos, gruñidos y viejos de treinta años. {L G24 DA22}
+- Y es leyenda la imagen de siempre: harapos, gruñidos y viejos de treinta años. {L GI24 DA22}
 - No sabemos cómo se llamaban, ni de qué se reían. Pero sabemos dónde tiraban los huesos para no pisarlos. {I P26}
 - Las fuentes están en la descripción. En el próximo episodio, los que cambiaron la caza por el trigo: cómo llegó la agricultura. {N}

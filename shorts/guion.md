@@ -88,5 +88,5 @@ Cada uno plantea una sola pregunta y remite al vídeo completo. Las claves de fu
 - Ciervo, caballo y hasta lapas. El mar estaba a doce kilómetros. {H P26}
 - Los huesos grandes aparecen en los bordes. Los apartaban para no pisarlos. {I P26}
 - Entre ellos hay un diente de cabra con un agujero. Era un adorno. {I P26}
-- ¿Harapos? Tampoco. En Europa ya cosían con agujas de hueso. {H G24}
+- ¿Harapos? Tampoco. En Europa ya cosían con agujas de hueso. {H GI24}
 - La historia completa, en el vídeo del canal. {N}

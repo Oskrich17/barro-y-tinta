@@ -1,7 +1,7 @@
 Clave | Referencia | Qué se ha leído | Enlace
 --- | --- | --- | ---
 P26 | Portero, R., García-Noriega, C., Álvarez-Fernández, E., Elorza, M., Ontañón, R. y Arias, P. (2026). Subsistence strategies in Magdalenian dwelling structure I-A of the Lower Gallery of La Garma (Cantabria, Spain). PLoS ONE, 21(12), e0362403 | Introducción, métodos, resultados, discusión, conclusiones y respuestas a los revisores | https://doi.org/10.1371/journal.pone.0362403
-G24 | Gilligan, I. y otros (2024). Paleolithic eyed needles and the evolution of dress. Science Advances, 10 | Las partes sobre Europa, el Magdaleniense, las capas de ropa y los punzones | https://pmc.ncbi.nlm.nih.gov/articles/PMC11212769/
+GI24 | Gilligan, I. y otros (2024). Paleolithic eyed needles and the evolution of dress. Science Advances, 10 | Las partes sobre Europa, el Magdaleniense, las capas de ropa y los punzones | https://pmc.ncbi.nlm.nih.gov/articles/PMC11212769/
 D23 | Doyon, L. y otros (2023). A 39,600-year-old leather punch board from Canyars, Gavà, Spain. Science Advances, 9 | Resumen, introducción y discusión | https://doi.org/10.1126/sciadv.adg0834
 MG25 | McGrath, K. y otros (2025). Late Paleolithic whale bone tools reveal human and whale ecology in the Bay of Biscay. Nature Communications, 16 | Resumen, resultados y discusión sobre el origen de los huesos. Hay una corrección de autor de agosto de 2025, de la que se ha visto el resumen | https://doi.org/10.1038/s41467-025-59486-8
 G15 | García-González, R. y otros (2015). Dietary inferences through dental microwear and isotope analyses of the Lower Magdalenian individual from El Mirón Cave (Cantabria, Spain). Journal of Archaeological Science, 60, 28-38 | Solo el resumen | http://cir.cenieh.es/handle/20.500.12136/276
@@ -18,7 +18,7 @@ B26P | Marsh, W. A., Scarsbrook, L. y otros (2026). Dogs were widely distributed
 - La costa a 12 km es la que da P26 para el Magdaleniense medio. Los 5 km son los de hoy.
 - El marisco: menos del 0,1 % de las calorías teóricas de los animales identificados. Es un cálculo de lo que pudieron dar, no de lo que se comió.
 - Cervatillos: dos crías de menos de cuatro meses. Los propios autores avisan de que faltan estudios más finos sobre la estación.
-- Aguja y punzones: G24 da el Solutrense (unos 26.000 años) para las primeras agujas de Europa occidental. No se ha comprobado que haya agujas en esta cabaña y el guion no lo dice.
+- Aguja y punzones: GI24 da el Solutrense (unos 26.000 años) para las primeras agujas de Europa occidental. No se ha comprobado que haya agujas en esta cabaña y el guion no lo dice.
 - Ballenas: 83 objetos trabajados de 26 yacimientos de la región cantábrica y del suroeste de Francia, con fechas entre 20.000 y 14.000 años.
 - El Mirón: la persona está fechada en 15.460 ± 40 BP sin calibrar, más antigua que la cabaña de La Garma. El resumen habla de «recursos acuáticos»; «de pescado o marisco» es nuestra forma de decirlo.
 - Luces (MA21, tabla 1): cinco antorchas, de 19 a 61 minutos, 41 de media; dos lámparas, más de 60 minutos. El alcance medio fue de casi 3 m para la antorcha y 1,5 m para la lámpara.

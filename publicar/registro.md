@@ -40,3 +40,8 @@
 - 2026-12-26 00:01 UTC: subido en privado FVd3qIc9_60 («¿Por qué nadie creyó en Altamira? #Shorts»)
 - 2026-12-26 00:01 UTC: bUteMQmZAuc se publicará el 2026-12-30T11:00:00Z
 - 2026-12-26 00:01 UTC: FVd3qIc9_60 se publicará el 2026-12-30T11:00:00Z
+- 2026-12-28 12:45 UTC: subido en privado 1jmECKDLo8M («Un día en la Edad de Hielo: la casa que quedó dentro de una cueva»)
+- 2026-12-28 12:45 UTC: subido en privado sLknWG96QJI («¿Vivían en cavernas? Una casa de la Edad de Hielo #Shorts»)
+- 2026-12-28 12:45 UTC: miniatura puesta en 1jmECKDLo8M
+- 2026-12-28 12:45 UTC: 1jmECKDLo8M se publicará el 2027-01-01T11:00:00Z
+- 2026-12-28 12:45 UTC: sLknWG96QJI se publicará el 2027-01-01T11:00:00Z

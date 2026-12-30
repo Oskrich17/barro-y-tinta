@@ -48,4 +48,4 @@ Canal de YouTube de historia de España: «La historia de España y cómo la sab
 ## Avisos
 - El repositorio es público: no subir nada confidencial, credenciales ni datos personales.
 - mezcla.wav no se guarda: se regenera con prueba-01/sonido.py.
-- T01E10 «Los que cambiaron la caza por el trigo» y su short 10 (sandalias de Albuñol): guiones aprobados por el propietario el 28-12-2026. Previstos para el 3-1-2027. El cierre anuncia los megalitos como T01E11.
+- T01E10 «Los que cambiaron la caza por el trigo» y su short 10 (sandalias de Albuñol): guiones aprobados por el propietario el 28-12-2026. Vídeo, short y miniatura aprobados por el propietario el 30-12-2026, subidos (B60kk3iT-oo y tF1La1yIaWo) y programados para el 3-1-2027 a las 11:00 UTC. El cierre anuncia los megalitos como T01E11.
